@@ -1,0 +1,2 @@
+import {PageHeading,SandboxNotice,Panel} from "@/components/ui";
+export default function Page(){return <><PageHeading eyebrow="Workspace / Developer portal" title="Developer portal" description="Explore the sandbox API and integration resources."/><SandboxNotice/><Panel title="Prototype workspace"><p className="text-sm leading-7 text-slate-600">API credentials and external partner onboarding are not enabled in this prototype.</p><p className="mt-4 text-sm text-slate-500">This module is scaffolded for the next development phase.</p></Panel></>}

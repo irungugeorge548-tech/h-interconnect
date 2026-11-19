@@ -1,0 +1,5 @@
+"use client";
+import {useEffect,useState} from "react";
+import {api} from "@/lib/api";
+import {PageHeading,SandboxNotice,Panel} from "@/components/ui";
+export default function Audit(){const [rows,setRows]=useState<any[]>([]),[err,setErr]=useState("");useEffect(()=>{api.audit().then(setRows).catch(e=>setErr(e.message));},[]);return <><PageHeading eyebrow="Governance / Security" title="Security & audit" description="Recent recorded sandbox events and administrative activity."/><SandboxNotice/>{err&&<p className="text-sm text-red-700">{err}</p>}<Panel title="Recent audit events"><div className="space-y-4">{rows.map(r=><div key={r.id} className="border-b border-slate-100 pb-4"><div className="flex flex-wrap justify-between gap-2"><b className="text-sm text-[#102A4C]">{r.event_type}</b><span className="text-xs text-slate-400">{new Date(r.created_at).toLocaleString()}</span></div><p className="mt-1 text-sm text-slate-600">{r.description}</p><p className="mt-1 text-xs text-slate-400">Transaction ID: {r.transaction_id??"System"}</p></div>)}</div></Panel></>}

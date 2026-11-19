@@ -1,0 +1,2 @@
+import {PageHeading,SandboxNotice,Panel} from "@/components/ui";
+export default function Page(){return <><PageHeading eyebrow="Workspace / Settlement tracking" title="Settlement tracking" description="Monitor simulated settlement batches and lifecycle states."/><SandboxNotice/><Panel title="Prototype workspace"><p className="text-sm leading-7 text-slate-600">Settlement records do not represent actual movement or receipt of funds.</p><p className="mt-4 text-sm text-slate-500">This module is scaffolded for the next development phase.</p></Panel></>}

@@ -1,0 +1,2 @@
+import {PageHeading,SandboxNotice,Panel} from "@/components/ui";
+export default function Page(){return <><PageHeading eyebrow="Workspace / Reports" title="Reports" description="Review operational summaries for the sandbox environment."/><SandboxNotice/><Panel title="Prototype workspace"><p className="text-sm leading-7 text-slate-600">Reporting views are preliminary and based on local sandbox records.</p><p className="mt-4 text-sm text-slate-500">This module is scaffolded for the next development phase.</p></Panel></>}

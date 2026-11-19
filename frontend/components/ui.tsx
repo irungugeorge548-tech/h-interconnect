@@ -1,0 +1,7 @@
+import { ReactNode } from "react";
+export function PageHeading({eyebrow,title,description,action}:{eyebrow:string;title:string;description:string;action?:ReactNode}) {
+  return <div className="mb-7 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p className="text-xs font-semibold uppercase tracking-wider text-slate-500">{eyebrow}</p><h1 className="mt-2 text-3xl font-bold tracking-tight text-[#102A4C]">{title}</h1><p className="mt-2 text-sm text-slate-500">{description}</p></div>{action}</div>;
+}
+export function SandboxNotice(){return <div className="mb-6 rounded-xl border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-[#16365C]"><b>Sandbox environment:</b> All records are simulated. No live financial transactions are processed.</div>}
+export function Stat({label,value,note}:{label:string;value:string|number;note:string}){return <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><p className="text-sm text-slate-500">{label}</p><p className="mt-3 text-3xl font-bold text-[#102A4C]">{value}</p><p className="mt-1 text-xs text-slate-400">{note}</p></div>}
+export function Panel({title,children}:{title:string;children:ReactNode}){return <section className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"><div className="border-b border-slate-100 px-5 py-4 font-semibold text-[#102A4C]">{title}</div><div className="p-5">{children}</div></section>}

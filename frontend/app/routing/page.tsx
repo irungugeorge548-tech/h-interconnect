@@ -1,0 +1,2 @@
+import {PageHeading,SandboxNotice,Panel} from "@/components/ui";
+export default function Page(){return <><PageHeading eyebrow="Workspace / Network routing" title="Network routing" description="Configure and review simulated routing paths between participating institutions."/><SandboxNotice/><Panel title="Prototype workspace"><p className="text-sm leading-7 text-slate-600">Routing policies are illustrative. No external institution endpoints are connected.</p><p className="mt-4 text-sm text-slate-500">This module is scaffolded for the next development phase.</p></Panel></>}

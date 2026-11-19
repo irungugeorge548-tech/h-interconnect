@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: hinterconnect-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: hinterconnect
+      POSTGRES_USER: hic_user
+      POSTGRES_PASSWORD: change_this_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - hinterconnect_pgdata:/var/lib/postgresql/data
+volumes:
+  hinterconnect_pgdata:

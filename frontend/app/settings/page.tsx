@@ -1,0 +1,2 @@
+import {PageHeading,SandboxNotice,Panel} from "@/components/ui";
+export default function Page(){return <><PageHeading eyebrow="Workspace / Settings" title="Settings" description="Review environment and workspace configuration."/><SandboxNotice/><Panel title="Prototype workspace"><p className="text-sm leading-7 text-slate-600">This prototype does not expose production secrets or live institution settings.</p><p className="mt-4 text-sm text-slate-500">This module is scaffolded for the next development phase.</p></Panel></>}
